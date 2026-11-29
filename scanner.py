@@ -1,3 +1,4 @@
+
 import asyncio
 import logging
 import threading
@@ -49,7 +50,7 @@ HISTORY_1M = 250
 MIN_CANDLES_1M = 200
 MAX_CANDLES = 400
 
-OTC_TICK_TIME_OFFSET_SECONDS = 7200
+OTC_TICK_TIME_OFFSET_SECONDS = 0
 
 MAX_CANDLE_START_DELAY = 2
 
